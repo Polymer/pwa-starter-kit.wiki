@@ -1,11 +1,33 @@
 Welcome to the `pwa-starter-kit` wiki! This project contains a set of sample templates that are meant to be used as a starting point for building PWAs, that give you responsive layouts, service workers, state management and more!
 
-### Sample apps
-Here are some applications that have been built using this template:
-- Hacker News ([code](https://github.com/PolymerLabs/polymer-redux-hn), [demo](https://polymer-redux-hn.appspot.com/)) -- a small Hacker News client
-- Flash Cards ([code](https://github.com/notwaldorf/flash-cards), [demo](https://flash-cards.netlify.com)) -- an app to learn Japanese with flash cards
-- Books ([code](https://github.com/PolymerLabs/books), [demo](https://books-pwakit.appspot.com/)) -- a book searching app
-- Shop ([code](https://github.com/polymer/shop/tree/lit-element), [demo]()) -- a sample e-commerce shopping site
-- Real World ([code](https://github.com/keanulee/polymer-redux-realworld-example-app), [demo]()) -- a fullstack, Medium clone, made for the [gothinkster](https://github.com/gothinkster/realworld) project
+## Sample apps
+Here are some applications that we have built using this template:
 
+### Hacker News ([code](https://github.com/PolymerLabs/polymer-redux-hn), [demo](https://polymer-redux-hn.appspot.com/))
+- a small Hacker News client, inspired by the [HN PWA](https://hnpwa.com/) project that compares implementations for the same PWA app
+- pattern for fetching data from a generic API
+- pattern for using [`indexDB`](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) for local storage.
+
+### Flash Cards ([code](https://github.com/notwaldorf/flash-cards), [demo](https://flash-cards.netlify.com))
+- flash-cards game to help you learn Japanese (but can be extended for any language and set of cards)
+- pattern for storing state in [`localStorage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
+- pattern for loading local data `json` files
+- uses the [`SpeechSynthesis`](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis) API
+
+### Books ([code](https://github.com/PolymerLabs/books), [demo](https://books-pwakit.appspot.com/))
+- app that searches for books using the Google Books API
+- shows how to use the Embedded Viewer API to display book content
+- pattern for using UI loading placeholders
+- pattern for re-fetching data when the network state changes
+
+### Shop ([code](https://github.com/polymer/shop/tree/lit-element), [demo]())
+- a sample e-commerce shopping site
+- pattern for a real-life shopping cart and store checkout flow
+- pattern for using custom announcers for accessibility
+
+### Real World ([code](https://github.com/keanulee/polymer-redux-realworld-example-app), [demo]())
+- experimental project: still in progress!
+- a full-stack, Medium clone, made for the [gothinkster](https://github.com/gothinkster/realworld) project
+- pattern for using [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) to communicate with a server API
+- pattern for authentication via username/password
 
