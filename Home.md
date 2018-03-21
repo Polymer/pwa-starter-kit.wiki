@@ -1,7 +1,8 @@
 Welcome to the `pwa-starter-kit` wiki! This project contains a set of sample templates that are meant to be used as a starting point for building PWAs, that give you responsive layouts, service workers, state management and more!
 
-## Sample apps
-Here are some applications that we have built using this template:
+## Sample apps &nbsp;&nbsp; ![built_with pwa–starter–kit_](https://img.shields.io/badge/built_with-pwa–starter–kit_-blue.svg)
+
+Here are some applications that we built with this template:
 
 ### Hacker News ([code](https://github.com/PolymerLabs/polymer-redux-hn), [demo](https://polymer-redux-hn.appspot.com/))
 - a small Hacker News client, inspired by the [HN PWA](https://hnpwa.com/) project that compares implementations for the same PWA app
