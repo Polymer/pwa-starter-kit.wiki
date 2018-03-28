@@ -21,7 +21,7 @@ Here are some applications that we built with this template:
 - pattern for using UI loading placeholders
 - pattern for re-fetching data when the network state changes
 
-### Shop ([code](https://github.com/polymer/shop/tree/lit-element), [demo]())
+### Shop ([code](https://github.com/polymer/shop/tree/lit-element), [demo](https://lit-element-dot-polymer-shop.appspot.com/))
 - a sample e-commerce shopping site
 - pattern for a real-life shopping cart and store checkout flow
 - pattern for using custom announcers for accessibility
