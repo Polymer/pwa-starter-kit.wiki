@@ -22,6 +22,7 @@ Here are some applications that we built with this template:
 - pattern for using UI loading placeholders
 - pattern for re-fetching data when the network state changes
 - pattern for integrating [Google Sign-In](https://developers.google.com/identity/protocols/OAuth2UserAgent)
+- uses the [SpeechRecognition](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition) API
 
 ### Shop ([code](https://github.com/polymer/shop/tree/lit-element), [demo](https://lit-element-dot-polymer-shop.appspot.com/))
 - a sample e-commerce shopping site
