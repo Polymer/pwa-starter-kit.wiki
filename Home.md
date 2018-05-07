@@ -1,6 +1,6 @@
 Welcome to the `pwa-starter-kit` wiki! This project contains a set of sample templates that are meant to be used as a starting point for building PWAs, that give you responsive layouts, service workers, state management and more!
 
-## Sample apps &nbsp;&nbsp; ![built_with pwa–starter–kit_](https://img.shields.io/badge/built_with-pwa–starter–kit_-blue.svg)
+## Sample apps &nbsp;&nbsp; [![Built with pwa–starter–kit](https://img.shields.io/badge/built_with-pwa–starter–kit_-blue.svg)](https://github.com/Polymer/pwa-starter-kit "Built with pwa–starter–kit")
 
 Here are some applications that we built with this template:
 
